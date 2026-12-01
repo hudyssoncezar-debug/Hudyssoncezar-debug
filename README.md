@@ -10,7 +10,7 @@ Focused on developing practical software solutions for business management, prod
 
 | Project | Description |
 | --- | --- |
-| SIGA | Institutional management web application |
+| Institutional Management System | Web-based management solution developed during a curricular internship; project details remain confidential |
 | Colinha | Android shopping and expense management application |
 | CafeGestao | Restaurant management desktop application |
 | Mais Um | Workout planning and fitness tracking application |
