@@ -18,6 +18,8 @@ Focused on developing practical software solutions for business management, prod
 | Projeto Nosso Lar | Website for a home renovation initiative |
 | Digital Comparison Platform | Previously published WordPress comparison website |
 
+[Explore my project portfolio](PROJECTS.md)
+
 ## Technologies and tools
 
 - **Web:** React, TypeScript, Supabase, Vercel
